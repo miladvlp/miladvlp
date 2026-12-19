@@ -60,6 +60,14 @@ My approach combines **applied AI**, **software architecture**, and **practical 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 
+## Contribution Snake
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/miladvlp/miladvlp/snake-output/snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/miladvlp/miladvlp/snake-output/snake-light.svg">
+  <img alt="Animated snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/miladvlp/miladvlp/snake-output/snake-light.svg">
+</picture>
+
 ---
 
 <p align="center">
